@@ -1,0 +1,5 @@
+from,to,distance_m,bidirectional,enabled
+GATE_A,SA,1,true,true
+GATE_A,LA,2,true,true
+GATE_B,SB,1,true,true
+GATE_B,LB,2,true,true

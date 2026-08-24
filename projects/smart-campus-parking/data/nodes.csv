@@ -1,0 +1,18 @@
+id,label,type,zone,vehicle_type,lane,depth
+GATE_A,Main gate,GATE,NONE,ANY,,0
+GATE_B,Secondary gate,GATE,NONE,ANY,,0
+J0,Central junction,JUNCTION,NONE,ANY,,0
+JS,Student zone junction,JUNCTION,NONE,ANY,,0
+JL,Lecturer zone junction,JUNCTION,NONE,ANY,,0
+JC,Car park junction,JUNCTION,NONE,ANY,,0
+SM01,Student motorcycle 01,SLOT,STUDENT,MOTORCYCLE,SM-A,1
+SM02,Student motorcycle 02,SLOT,STUDENT,MOTORCYCLE,SM-A,2
+SM03,Student motorcycle 03,SLOT,STUDENT,MOTORCYCLE,SM-A,3
+LM01,Lecturer motorcycle 01,SLOT,LECTURER,MOTORCYCLE,LM-A,1
+LM02,Lecturer motorcycle 02,SLOT,LECTURER,MOTORCYCLE,LM-A,2
+LM03,Lecturer motorcycle 03,SLOT,LECTURER,MOTORCYCLE,LM-A,3
+LM04,Lecturer motorcycle 04,SLOT,LECTURER,MOTORCYCLE,LM-A,4
+SC01,Student car 01,SLOT,STUDENT,CAR,SC-A,1
+SC02,Student car 02,SLOT,STUDENT,CAR,SC-A,2
+LC01,Lecturer car 01,SLOT,LECTURER,CAR,LC-A,1
+LC02,Lecturer car 02,SLOT,LECTURER,CAR,LC-A,2

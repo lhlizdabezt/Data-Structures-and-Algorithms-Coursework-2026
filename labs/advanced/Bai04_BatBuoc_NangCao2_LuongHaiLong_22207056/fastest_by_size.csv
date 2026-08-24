@@ -1,0 +1,5 @@
+n,fastest_algorithm,time_ms
+1000,Radix,0.023433
+5000,Radix,0.116867
+10000,Radix,0.277867
+20000,Radix,0.846733

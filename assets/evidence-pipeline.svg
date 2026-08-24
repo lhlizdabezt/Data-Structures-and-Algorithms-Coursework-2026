@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Campus Parking evidence pipeline</title>
+  <desc id="desc">CSV inputs flow into the C++17 core, then into deterministic receipts and a read-only static web viewer.</desc>
+  <rect width="1200" height="330" rx="24" fill="#071b2d"/>
+  <text x="54" y="55" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="750">EVIDENCE PIPELINE</text>
+  <text x="54" y="84" fill="#b9cbd5" font-family="Segoe UI, Arial, sans-serif" font-size="16">The browser presents C++ results; it does not recompute business algorithms.</text>
+
+  <g transform="translate(54 126)">
+    <g>
+      <rect width="220" height="126" rx="15" fill="#f8fbfc"/>
+      <text x="20" y="38" fill="#2c7a83" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">INPUT</text>
+      <text x="20" y="70" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">CSV + CONFIG</text>
+      <text x="20" y="99" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Map, fees, camera logs</text>
+    </g>
+
+    <rect x="232" y="58" width="46" height="4" rx="2" fill="#55c2c9"/>
+    <polygon points="278,52 292,60 278,68" fill="#55c2c9"/>
+
+    <g transform="translate(304 0)">
+      <rect width="254" height="126" rx="15" fill="#dceff0"/>
+      <text x="20" y="38" fill="#2c7a83" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">SOURCE OF TRUTH</text>
+      <text x="20" y="70" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">C++17 CORE</text>
+      <text x="20" y="99" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Algorithms and state rules</text>
+    </g>
+
+    <rect x="570" y="58" width="46" height="4" rx="2" fill="#55c2c9"/>
+    <polygon points="616,52 630,60 616,68" fill="#55c2c9"/>
+
+    <g transform="translate(642 0)">
+      <rect width="220" height="126" rx="15" fill="#fff4dd"/>
+      <text x="20" y="38" fill="#9a6b13" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">RECEIPTS</text>
+      <text x="20" y="70" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">TEST + JSON</text>
+      <text x="20" y="99" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">24 tests and 21 events</text>
+    </g>
+
+    <rect x="874" y="58" width="46" height="4" rx="2" fill="#55c2c9"/>
+    <polygon points="920,52 934,60 920,68" fill="#55c2c9"/>
+
+    <g transform="translate(946 0)">
+      <rect width="200" height="126" rx="15" fill="#f8fbfc"/>
+      <text x="20" y="38" fill="#2c7a83" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">PRESENTATION</text>
+      <text x="20" y="70" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">STATIC WEB</text>
+      <text x="20" y="99" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Read-only event replay</text>
+    </g>
+  </g>
+</svg>

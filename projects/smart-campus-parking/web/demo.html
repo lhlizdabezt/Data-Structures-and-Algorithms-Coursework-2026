@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06385b">
+  <meta name="description" content="Eight-stage parking simulation replayed from 21 events produced by the C++17 program.">
+  <title>Topic 11 | Smart Campus Parking Simulation</title>
+  <link rel="icon" href="assets/hcmus-logo-official.png" type="image/png">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css?v=20260807-4">
+  <link rel="stylesheet" href="css/landing.css?v=20260807-4">
+  <script type="module" src="js/demo-app.js?v=20260807-4"></script>
+</head>
+<body class="landing-page">
+  <a class="skip-link" href="#simulation">Skip to simulation</a>
+
+  <header class="landing-header">
+    <a class="landing-brand" href="#top" aria-label="Back to top">
+      <img src="assets/hcmus-logo-official.png" width="48" height="48" alt="VNUHCM - University of Science logo">
+      <span>
+        <strong>SMART CAMPUS PARKING</strong>
+        <small>Topic 11 · Group 08 · 24DTV_DKD2</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <p class="cpp-status" id="source-indicator" role="status" aria-live="polite">
+        <span aria-hidden="true"></span>Loading C++17 data...
+      </p>
+      <button type="button" class="quiet-button" data-open-evidence>Technical details</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="landing-intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="intro-kicker">Project defense simulation · runtime evidence</p>
+        <h1 id="page-title">Smart Campus Parking <span>and Route Guidance</span></h1>
+        <p class="demo-abstract">The demo starts with <strong id="abstract-node-count">-</strong> graph nodes and <strong id="abstract-slot-count">-</strong> parking slots. The system processes check-in, slot allocation, BFS/Dijkstra comparison, approximate license-plate lookup, relocation confirmation, and check-out with a fee of <strong id="abstract-fee">-</strong> VND. The final state contains <strong id="abstract-occupied">-</strong> occupied slots, <strong id="abstract-active">-</strong> active sessions, <strong id="abstract-holding">-</strong> in Holding, <strong id="abstract-waiting">-</strong> waiting, and invariant status <strong id="abstract-invariant">-</strong>.</p>
+      </div>
+      <dl class="intro-proof" aria-label="Evidence summary">
+        <div><dt>Unit test</dt><dd id="proof-tests">-</dd></div>
+        <div><dt>C++ events</dt><dd id="proof-events">-</dd></div>
+        <div><dt>Invariant</dt><dd id="proof-invariant">-</dd></div>
+      </dl>
+    </section>
+
+    <nav class="scenario-rail case-flow" id="scenario-nav" aria-label="Select C++ event stage">
+      <button type="button" data-scenario="route" aria-current="true">
+        <span class="case-wire" aria-hidden="true"></span>
+        <span class="scenario-number">01</span>
+        <span><strong>Initialization &amp; routing</strong><small id="case-fact-route">Loading C++ data</small></span>
+      </button>
+      <button type="button" data-scenario="lecturer-checkin">
+        <span class="case-wire" aria-hidden="true"></span>
+        <span class="scenario-number">02</span>
+        <span><strong>Lecturer check-in</strong><small id="case-fact-lecturer">Events 02-03</small></span>
+      </button>
+      <button type="button" data-scenario="student-checkin">
+        <span class="case-wire" aria-hidden="true"></span>
+        <span class="scenario-number">03</span>
+        <span><strong>Student check-in</strong><small id="case-fact-student">Events 04-06</small></span>
+      </button>
+      <button type="button" data-scenario="overflow">
+        <span class="case-wire" aria-hidden="true"></span>
+        <span class="scenario-number">04</span>
+        <span><strong>Overflow &amp; Queue</strong><small id="case-fact-overflow">Events 07-09</small></span>
+      </button>
+      <button type="button" data-scenario="lookup-plan">
+        <span class="case-wire" aria-hidden="true"></span>
+        <span class="scenario-number">05</span>
+        <span><strong>Hash &amp; Min-Heap</strong><small id="case-fact-lookup">Events 10-11</small></span>
+      </button>
+      <button type="button" data-scenario="relocation">
+        <span class="case-wire" aria-hidden="true"></span>
+        <span class="scenario-number">06</span>
+        <span><strong>Stack relocation</strong><small id="case-fact-relocation">Events 12-16</small></span>
+      </button>
+      <button type="button" data-scenario="fuzzy-checkout">
+        <span class="case-wire" aria-hidden="true"></span>
+        <span class="scenario-number">07</span>
+        <span><strong>OCR &amp; check-out</strong><small id="case-fact-checkout">Events 17-19</small></span>
+      </button>
+      <button type="button" data-scenario="verification">
+        <span class="scenario-number">08</span>
+        <span><strong>Sorting &amp; verification</strong><small id="case-fact-verification">Events 20-21</small></span>
+      </button>
+    </nav>
+
+    <section class="final-result-strip" aria-labelledby="final-result-title">
+      <div>
+        <span>FINAL C++ RESULT</span>
+        <strong id="final-result-title">State after 21 events</strong>
+      </div>
+      <dl>
+        <div><dt>Occupied slots</dt><dd id="final-occupied">-</dd></div>
+        <div><dt>Active sessions</dt><dd id="final-active">-</dd></div>
+        <div><dt>Holding</dt><dd id="final-holding">-</dd></div>
+        <div><dt>Waiting</dt><dd id="final-waiting">-</dd></div>
+        <div><dt>Invariant</dt><dd id="final-invariant">-</dd></div>
+      </dl>
+    </section>
+
+    <section class="simulation-studio" id="simulation" aria-labelledby="scenario-title">
+      <div class="stage-column">
+        <figure class="simulation-panel landing-simulation">
+          <div class="simulation-statusbar">
+            <p><span class="live-dot" aria-hidden="true"></span><strong>WEIGHTED GRAPH / ROUTE PLOTTER</strong> · <span id="scenario-name">ROUTE GUIDANCE</span></p>
+            <p><span id="sim-clock">-</span> · C++ event <span id="sim-sequence">-</span></p>
+          </div>
+          <div class="demo-visual-toolbar">
+            <div>
+              <strong id="visual-title">Weighted graph</strong>
+              <p id="demo-graph-caption">Nodes, edges, weights, and routes are read from demo.json.</p>
+            </div>
+            <div class="view-mode-selector" role="group" aria-label="Select visualization">
+              <button type="button" id="show-demo-graph" aria-pressed="true">17-node graph</button>
+              <button type="button" id="show-demo-simulator" aria-pressed="false">Operations layout</button>
+            </div>
+            <div class="route-selector demo-route-selector" role="group" aria-label="Select displayed route">
+              <button type="button" id="show-demo-event-route" aria-pressed="true">Event route</button>
+              <button type="button" id="show-demo-bfs" aria-pressed="false">BFS</button>
+              <button type="button" id="show-demo-dijkstra" aria-pressed="false">Dijkstra</button>
+            </div>
+          </div>
+          <div class="map-event-rail is-info" id="sim-event-rail" role="status" aria-live="polite" aria-atomic="true" data-presentation-only="true">
+            <strong class="rail-title">Loading C++ event</strong>
+            <span class="rail-fact">Data will be read from demo.json.</span>
+            <span class="rail-fact">JavaScript only presents the evidence.</span>
+          </div>
+          <div class="demo-view-stack">
+            <div class="graph-stage demo-graph-stage" id="demo-graph-stage" data-demo-view="graph" aria-label="17-node weighted graph"></div>
+            <div class="simulation-stage" id="simulation-stage" data-demo-view="simulator" aria-label="Top-down parking simulation" hidden></div>
+          </div>
+          <figcaption class="graph-legend" data-demo-legend="graph">
+            <span><i class="legend-symbol legend-gate" aria-hidden="true"></i>Gate</span>
+            <span><i class="legend-symbol legend-junction" aria-hidden="true"></i>Junction</span>
+            <span><i class="legend-symbol legend-student" aria-hidden="true"></i>Student slot</span>
+            <span><i class="legend-symbol legend-lecturer" aria-hidden="true"></i>Lecturer slot</span>
+            <span><i class="legend-line" aria-hidden="true"></i>Route returned by C++</span>
+          </figcaption>
+          <figcaption class="simulation-legend" data-demo-legend="simulator" hidden>
+            <span><i class="vehicle-key is-student" aria-hidden="true"></i>Student</span>
+            <span><i class="vehicle-key is-lecturer" aria-hidden="true"></i>Lecturer</span>
+            <span><i class="vehicle-key is-overflow" aria-hidden="true"></i>Overflow vehicle</span>
+            <span><i class="route-key" aria-hidden="true"></i>C++ route</span>
+            <span><i class="camera-key" aria-hidden="true"></i>Camera / OCR</span>
+          </figcaption>
+        </figure>
+
+        <div class="transport-dock">
+          <div class="replay-controls" role="group" aria-label="Scenario controls">
+            <button type="button" id="event-reset" title="Restart scenario" aria-label="Restart scenario">↺ <span>Reset</span></button>
+            <button type="button" id="event-previous" title="Previous step" aria-label="View previous step">← <span>Previous</span></button>
+            <button type="button" id="event-play" class="control-primary" aria-label="Play scenario automatically">▶ <span>Play scenario</span></button>
+            <button type="button" id="event-pause" aria-label="Pause automatic playback">Ⅱ <span>Pause</span></button>
+            <button type="button" id="event-next" title="Next step" aria-label="View next step"><span>Next</span> →</button>
+          </div>
+          <div class="scenario-progress" id="scenario-progress" aria-label="Scenario progress"></div>
+        </div>
+      </div>
+
+      <aside class="story-console" aria-labelledby="scenario-title">
+        <header class="story-head">
+          <div class="story-index">
+            <span>STEP <strong id="event-position">-</strong>/<span id="event-total">-</span></span>
+            <span id="current-event-type">EVENT</span>
+          </div>
+          <p class="story-eyebrow" id="scenario-summary">Compare minimum edge count with minimum total distance.</p>
+          <h2 id="scenario-title">Loading simulation...</h2>
+          <time id="current-event-time"></time>
+          <p id="current-event-description"></p>
+        </header>
+
+        <section class="operation-readout" aria-label="Current decision">
+          <div><span>DATA STRUCTURE / ALGORITHM</span><strong id="sim-algorithm">-</strong></div>
+          <div><span>RESULT</span><strong id="sim-decision">-</strong></div>
+          <p id="sim-action">Loading state...</p>
+        </section>
+
+        <ol class="console-phases" aria-label="Four processing phases">
+          <li data-console-phase="capture"><span>01</span><strong>Camera</strong><small>Capture</small></li>
+          <li data-console-phase="lookup"><span>02</span><strong>Lookup</strong><small>Hash / slot</small></li>
+          <li data-console-phase="route"><span>03</span><strong>Route</strong><small>BFS / Dijkstra</small></li>
+          <li data-console-phase="commit"><span>04</span><strong>Commit</strong><small>Update</small></li>
+        </ol>
+
+        <section class="snapshot-strip" aria-label="Before and after snapshots">
+          <div><span>Occupied</span><strong id="sim-occupancy-diff">-</strong></div>
+          <div><span>Queue</span><strong id="sim-queue-diff">-</strong></div>
+          <div><span>Holding</span><strong id="sim-holding-diff">-</strong></div>
+        </section>
+
+        <section class="event-ledger-section" aria-labelledby="event-ledger-title">
+          <header>
+            <span>EVENT-STAGE LOG</span>
+            <strong id="event-ledger-title">C++ events in this stage</strong>
+          </header>
+          <ol class="event-ledger" id="scenario-event-ledger"></ol>
+        </section>
+
+        <div class="source-trace">
+          <span>DECISION SOURCE</span>
+          <strong>ParkingSystem C++17 → demo.json → replay</strong>
+          <small>Decisions, routes, and snapshots come from C++; Queue/Holding connectors only illustrate movement.</small>
+          <button type="button" data-open-evidence>View current event input/output</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="proof-bar" aria-label="Quality evidence">
+      <p><span>BUILD</span><strong id="proof-build-status">-</strong></p>
+      <p><span>UNIT TEST</span><strong id="proof-unit-status">-</strong></p>
+      <p><span>SANITIZER</span><strong id="proof-sanitizer-status">-</strong></p>
+      <p><span>STATE</span><strong id="proof-state-status">-</strong></p>
+      <button type="button" data-open-evidence>Open technical evidence →</button>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <p><strong>Topic 11</strong> · Data Structures and Algorithms Laboratory</p>
+    <p>Group 08 · 24DTV_DKD2 · Lecturer: Tran Tuan Kiet, M.Sc.</p>
+  </footer>
+
+  <dialog class="evidence-dialog" id="evidence-dialog" aria-labelledby="evidence-title" aria-describedby="evidence-note">
+    <div class="dialog-head">
+      <div>
+        <p>C++17 EVIDENCE</p>
+        <h2 id="evidence-title">Current event</h2>
+      </div>
+      <button type="button" id="evidence-close" aria-label="Close">×</button>
+    </div>
+    <p class="dialog-note" id="evidence-note">JavaScript does not compute routes, fees, fuzzy search, or slot-allocation decisions; this page only presents data exported by C++.</p>
+    <div class="evidence-grid">
+      <section><h3>Input</h3><dl id="event-input"></dl></section>
+      <section><h3>Output</h3><dl id="event-output"></dl></section>
+      <section><h3>Affected entities</h3><ul id="affected-entities"></ul></section>
+    </div>
+    <section class="verification-summary" aria-labelledby="verification-summary-title">
+      <h3 id="verification-summary-title">Verification from the C++ run</h3>
+      <dl>
+        <div><dt>Build</dt><dd id="evidence-build-status">-</dd></div>
+        <div><dt>Unit tests</dt><dd id="evidence-test-status">-</dd></div>
+        <div><dt>Sanitizer</dt><dd id="evidence-sanitizer-status">-</dd></div>
+        <div><dt>Final invariant</dt><dd id="evidence-invariant-status">-</dd></div>
+      </dl>
+      <p id="evidence-sanitizer-reason">-</p>
+    </section>
+    <div class="dialog-proof">
+      <span>Schema <strong id="schema-version">-</strong></span>
+      <span>Generator <strong id="generator-language">-</strong></span>
+      <span>Exported <strong id="source-generated">-</strong></span>
+    </div>
+  </dialog>
+
+  <section class="load-error" id="load-error" hidden aria-live="assertive">
+    <h1>Unable to read simulation data</h1>
+    <p id="load-error-message"></p>
+    <p>Serve the <code>web</code> directory over localhost; do not open it directly through <code>file://</code>.</p>
+  </section>
+
+  <noscript>This page requires JavaScript to replay demo.json; all algorithms still run in C++17.</noscript>
+</body>
+</html>

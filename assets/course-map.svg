@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">Course coverage map</title>
+  <desc id="desc">Four separated panels summarize programming foundations, algorithm families, data structures, and the integrated project.</desc>
+  <rect width="1200" height="310" rx="24" fill="#f4f7f9"/>
+  <text x="54" y="54" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="750">FROM FOUNDATIONS TO AN INTEGRATED SYSTEM</text>
+  <text x="54" y="83" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="16">Each stage is represented by source, data, and reproducible evidence.</text>
+
+  <g transform="translate(54 116)">
+    <g>
+      <rect width="246" height="138" rx="16" fill="#ffffff" stroke="#9ecbd0" stroke-width="2"/>
+      <text x="20" y="34" fill="#2c7a83" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">LABS 01-02</text>
+      <text x="20" y="65" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">FOUNDATIONS</text>
+      <text x="20" y="95" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Pointers, files, recursion</text>
+      <text x="20" y="118" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Searching and predicates</text>
+    </g>
+    <g transform="translate(276 0)">
+      <rect width="246" height="138" rx="16" fill="#ffffff" stroke="#9ebadb" stroke-width="2"/>
+      <text x="20" y="34" fill="#426f9f" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">LABS 03-04</text>
+      <text x="20" y="65" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">SORTING</text>
+      <text x="20" y="95" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Elementary algorithms</text>
+      <text x="20" y="118" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Heap, Shell, Merge, Radix</text>
+    </g>
+    <g transform="translate(552 0)">
+      <rect width="246" height="138" rx="16" fill="#ffffff" stroke="#d8bd80" stroke-width="2"/>
+      <text x="20" y="34" fill="#9a6b13" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">LABS 05-08</text>
+      <text x="20" y="65" fill="#102c3e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">STRUCTURES</text>
+      <text x="20" y="95" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Lists, Stack, Queue</text>
+      <text x="20" y="118" fill="#567080" font-family="Segoe UI, Arial, sans-serif" font-size="15">Trees and BST operations</text>
+    </g>
+    <g transform="translate(828 0)">
+      <rect width="264" height="138" rx="16" fill="#0f3348"/>
+      <text x="20" y="34" fill="#8bdce0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">LAB 09 + PROJECT</text>
+      <text x="20" y="65" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="750">INTEGRATION</text>
+      <text x="20" y="95" fill="#dce9ef" font-family="Segoe UI, Arial, sans-serif" font-size="15">Records and verification</text>
+      <text x="20" y="118" fill="#dce9ef" font-family="Segoe UI, Arial, sans-serif" font-size="15">C++17 parking simulation</text>
+    </g>
+  </g>
+</svg>

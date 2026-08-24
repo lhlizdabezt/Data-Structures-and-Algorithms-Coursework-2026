@@ -1,0 +1,2 @@
+from,to,distance_m,bidirectional,enabled
+GATE_A,J0,-2,true,true

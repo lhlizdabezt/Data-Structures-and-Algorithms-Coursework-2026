@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Data Structures and Algorithms Coursework 2026</title>
+  <desc id="desc">An academic banner with four evidence panels for C11 labs, C++17 algorithms, a team project, and verified tests.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071b2d"/>
+      <stop offset="1" stop-color="#123a4f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55c2c9"/>
+      <stop offset="1" stop-color="#d7a84b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#00101d" flood-opacity="0.34"/>
+    </filter>
+    <style>
+      .panel { animation: breathe 6s ease-in-out infinite; transform-origin: center; }
+      .panel:nth-of-type(2) { animation-delay: 1.5s; }
+      .panel:nth-of-type(3) { animation-delay: 3s; }
+      .panel:nth-of-type(4) { animation-delay: 4.5s; }
+      @keyframes breathe {
+        0%, 100% { opacity: .78; transform: translateY(0); }
+        25% { opacity: 1; transform: translateY(-4px); }
+        50% { opacity: .78; transform: translateY(0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .panel { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect x="46" y="42" width="8" height="112" rx="4" fill="url(#accent)"/>
+  <text x="82" y="78" fill="#8bdce0" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">VNUHCM - UNIVERSITY OF SCIENCE</text>
+  <text x="82" y="120" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="750">Data Structures and Algorithms</text>
+  <text x="82" y="153" fill="#dce9ef" font-family="Segoe UI, Arial, sans-serif" font-size="21">Coursework 2026 | C11 foundations and C++17 systems</text>
+
+  <g transform="translate(62 205)" filter="url(#shadow)">
+    <g class="panel">
+      <rect x="0" y="0" width="246" height="102" rx="15" fill="#f8fbfc"/>
+      <rect x="0" y="0" width="246" height="8" rx="4" fill="#55c2c9"/>
+      <text x="22" y="45" fill="#0d2a3d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="750">09 C11 LABS</text>
+      <text x="22" y="74" fill="#486273" font-family="Segoe UI, Arial, sans-serif" font-size="16">Files, sorting, lists, trees</text>
+    </g>
+    <g class="panel" transform="translate(270 0)">
+      <rect x="0" y="0" width="246" height="102" rx="15" fill="#f8fbfc"/>
+      <rect x="0" y="0" width="246" height="8" rx="4" fill="#6fa3d8"/>
+      <text x="22" y="45" fill="#0d2a3d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="750">07 ALGORITHMS</text>
+      <text x="22" y="74" fill="#486273" font-family="Segoe UI, Arial, sans-serif" font-size="16">Graph, Heap, Hash, Queue</text>
+    </g>
+    <g class="panel" transform="translate(540 0)">
+      <rect x="0" y="0" width="246" height="102" rx="15" fill="#f8fbfc"/>
+      <rect x="0" y="0" width="246" height="8" rx="4" fill="#d7a84b"/>
+      <text x="22" y="45" fill="#0d2a3d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="750">TEAM PROJECT</text>
+      <text x="22" y="74" fill="#486273" font-family="Segoe UI, Arial, sans-serif" font-size="16">Smart Campus Parking</text>
+    </g>
+    <g class="panel" transform="translate(810 0)">
+      <rect x="0" y="0" width="246" height="102" rx="15" fill="#f8fbfc"/>
+      <rect x="0" y="0" width="246" height="8" rx="4" fill="#63b27e"/>
+      <text x="22" y="45" fill="#0d2a3d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="750">24 / 24 TESTS</text>
+      <text x="22" y="74" fill="#486273" font-family="Segoe UI, Arial, sans-serif" font-size="16">Current verified receipt</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+Element-move comparison on the 20000-element master array
+Insertion Sort: 100187777 moves
+Shell Sort    : 355781 moves
+Shell Sort uses approximately 99.64% fewer moves than Insertion Sort on the same data.

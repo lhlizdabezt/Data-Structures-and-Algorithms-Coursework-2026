@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If this repository supports your work, cite the repository and the specific artifact used."
+title: "Data Structures and Algorithms Coursework 2026"
+type: software
+authors:
+  - family-names: "Luong"
+    given-names: "Hai Long"
+repository-code: "https://github.com/lhlizdabezt/Data-Structures-and-Algorithms-Coursework-2026"
+url: "https://github.com/lhlizdabezt/Data-Structures-and-Algorithms-Coursework-2026"
+version: "1.0.0"
+date-released: 2026-08-24
+keywords:
+  - data structures
+  - algorithms
+  - C11
+  - C++17
+  - academic coursework
+abstract: >-
+  A curated collection of C and C++ data-structures coursework, reproducible
+  reports, and a team Smart Campus Parking simulation with evidence-backed tests.
