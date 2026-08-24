@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -112,6 +113,30 @@ def validate_svg_assets(files: list[Path], errors: list[str]) -> None:
         text = data.decode("utf-8", errors="replace")
         if "<title" not in text or "<desc" not in text or 'role="img"' not in text:
             errors.append(f"custom SVG lacks accessible metadata: {path.relative_to(ROOT)}")
+        try:
+            root = ET.fromstring(text)
+        except ET.ParseError as exc:
+            errors.append(f"custom SVG is not valid XML: {path.relative_to(ROOT)}: {exc}")
+            continue
+
+        if path.name == "course-hero.svg":
+            panels = [element for element in root.iter() if element.get("class") == "panel"]
+            expected_transforms = [None, "translate(270 0)", "translate(540 0)", "translate(810 0)"]
+            actual_transforms = [panel.get("transform") for panel in panels]
+            if actual_transforms != expected_transforms:
+                errors.append("course hero panel positions changed or are incomplete")
+
+            style_text = "\n".join(
+                element.text or ""
+                for element in root.iter()
+                if element.tag.rsplit("}", 1)[-1] == "style"
+            )
+            geometric_property = r"\b(?:transform(?:-origin)?|translate|rotate|scale|offset-(?:path|distance))\s*:"
+            if re.search(geometric_property, style_text):
+                errors.append("course hero panel animation must not alter geometry")
+            animated_geometry = {"animateMotion", "animateTransform"}
+            if any(element.tag.rsplit("}", 1)[-1] in animated_geometry for element in root.iter()):
+                errors.append("course hero must not contain geometric animation")
 
 
 def validate_artifact_checksums(errors: list[str]) -> None:

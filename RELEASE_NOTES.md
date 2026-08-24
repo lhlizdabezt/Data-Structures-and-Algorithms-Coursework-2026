@@ -1,5 +1,13 @@
 # Release Notes
 
+## v1.0.1 - Course Banner Layout Fix
+
+- Removed geometric motion that replaced the fixed positions of the four course-banner cards.
+- Retained a subtle opacity pulse and reduced-motion support without card, border, or text overlap.
+- Added repository validation for fixed panel positions and the absence of geometric animation.
+- Reverified all 24 C++ tests, 21 exported demo events, seven report checksums, and the final invariant.
+- Preserved the coursework, reports, test counts, and documented sanitizer status.
+
 ## v1.0.0 - Verified Coursework Edition
 
 - Curated nine C11 foundation labs and six advanced C/C++ submissions.

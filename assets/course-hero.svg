@@ -14,14 +14,13 @@
       <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#00101d" flood-opacity="0.34"/>
     </filter>
     <style>
-      .panel { animation: breathe 6s ease-in-out infinite; transform-origin: center; }
+      .panel { animation: breathe 6s ease-in-out infinite; }
       .panel:nth-of-type(2) { animation-delay: 1.5s; }
       .panel:nth-of-type(3) { animation-delay: 3s; }
       .panel:nth-of-type(4) { animation-delay: 4.5s; }
       @keyframes breathe {
-        0%, 100% { opacity: .78; transform: translateY(0); }
-        25% { opacity: 1; transform: translateY(-4px); }
-        50% { opacity: .78; transform: translateY(0); }
+        0%, 50%, 100% { opacity: .78; }
+        25% { opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
         .panel { animation: none; }
