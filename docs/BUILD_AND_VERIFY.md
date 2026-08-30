@@ -16,7 +16,7 @@ From the repository root:
 pwsh ./build_all.ps1
 ```
 
-The script creates `.build/`, compiles all nine foundation labs and the selected advanced submissions, and builds both Smart Campus Parking executables. It stops on the first compiler failure.
+The script creates `.build/`, compiles all nine foundation labs and the seven selected advanced submissions, and builds both Smart Campus Parking executables. It stops on the first compiler failure.
 
 ## Run verification
 
@@ -27,10 +27,21 @@ pwsh ./verify_all.ps1
 Verification performs three independent checks:
 
 1. builds all configured targets with warnings enabled;
-2. runs the Smart Campus Parking unit-test executable against repository data; and
-3. checks repository links, generated-file exclusions, and public privacy rules.
+2. runs the Lab 02 source record against its synthetic input and the Smart Campus Parking unit-test executable against repository data; and
+3. checks repository links, checksums, generated-file exclusions, and public privacy rules.
 
 The expected project result is `24 PASS, 0 FAIL`. Sanitizer evidence is separate and is not inferred from an ordinary unit-test run.
+
+## Run the Lab 02 source record
+
+The Lab 02 example reads `data/input.txt` from its own directory. The public sample preserves the field structure without republishing the original student records.
+
+```powershell
+Set-Location ./labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056
+@('7.50', '10000002') | ../../../.build/advanced/lab02-searching-records.exe
+```
+
+The deterministic sample prints one student record for the requested average and confirms three increasing runs.
 
 ## Run the Smart Campus Parking demo
 

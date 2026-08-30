@@ -49,6 +49,7 @@ foreach ($index in 1..9) {
 $advancedOut = Join-Path $buildRoot 'advanced'
 New-Item -ItemType Directory -Path $advancedOut -Force | Out-Null
 $advancedTargets = @(
+  @{ Name = 'lab02-searching-records'; Compiler = $gcc; Standard = '-std=c11'; Source = 'labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/src/bai02.c' },
   @{ Name = 'lab03-sorting'; Compiler = $gxx; Standard = '-std=c++17'; Source = 'labs/advanced/Bai03_BatBuoc_NangCao_LuongHaiLong_22207056/Bai03_BatBuoc_LuongHaiLong_22207056.cpp' },
   @{ Name = 'lab04-required'; Compiler = $gxx; Standard = '-std=c++17'; Source = 'labs/advanced/Bai04_BatBuoc_NangCao2_LuongHaiLong_22207056/Bai04_BatBuoc_LuongHaiLong_22207056.cpp' },
   @{ Name = 'lab04-advanced'; Compiler = $gxx; Standard = '-std=c++17'; Source = 'labs/advanced/Bai04_BatBuoc_NangCao2_LuongHaiLong_22207056/Bai04_NangCao2_LuongHaiLong_22207056.cpp' },

@@ -14,7 +14,7 @@
 
 # Data Structures and Algorithms Coursework 2026
 
-This repository presents verified coursework from the Data Structures and Algorithms laboratory at VNUHCM-University of Science. It combines nine C11 foundation labs, six advanced student submissions, reproducible reports, and a C++17 Smart Campus Parking team project.
+This repository presents verified coursework from the Data Structures and Algorithms laboratory at VNUHCM-University of Science. It combines nine C11 foundation labs, seven advanced student submissions, reproducible reports, and a C++17 Smart Campus Parking team project.
 
 The public edition is curated from a larger local course archive. It keeps authored solutions and reproducible evidence while excluding lecturer-owned exam papers and slides, duplicate drafts, binaries, logs, private prompts, and other students' identifying records.
 
@@ -23,8 +23,9 @@ The public edition is curated from a larger local course archive. It keeps autho
 | Evidence | Current result | Reproduce |
 |---|---:|---|
 | Foundation labs | 9 C11 programs compile with strict warnings | `pwsh ./build_all.ps1` |
-| Advanced submissions | 6 focused C/C++ exercises and reports | See [`labs/advanced`](labs/advanced) |
-| Retained reports | 7 PDFs, 91 pages, SHA-256 fingerprinted | [`docs/ARTIFACT_CHECKSUMS.sha256`](docs/ARTIFACT_CHECKSUMS.sha256) |
+| Advanced submissions | 7 focused C/C++ exercises and reports | See [`labs/advanced`](labs/advanced) |
+| Retained reports | 8 PDFs, 94 pages, SHA-256 fingerprinted | [`docs/ARTIFACT_CHECKSUMS.sha256`](docs/ARTIFACT_CHECKSUMS.sha256) |
+| Publication boundaries | Handouts, lecturer slides, raw team material, binaries, and peer data withheld | [`docs/COURSE_MATERIALS_REGISTER.md`](docs/COURSE_MATERIALS_REGISTER.md) |
 | Smart Campus Parking | 24/24 C++ unit tests pass | `pwsh ./verify_all.ps1` |
 | Route comparison | BFS: 20 m; Dijkstra: 10 m | Project deterministic demo |
 | Evidence export | 21 events from the C++17 core | `web/data/demo.json` |
@@ -40,7 +41,7 @@ The public edition is curated from a larger local course archive. It keeps autho
 .
 |-- labs/
 |   |-- foundations/             # Nine compact C11 solutions
-|   `-- advanced/                # Personal C/C++ submissions and reports
+|   `-- advanced/                # Seven personal C/C++ submissions and reports
 |-- projects/
 |   `-- smart-campus-parking/    # Group 08 C++17 project, public edition
 |-- reports/                     # Consolidated student report and Typst source
@@ -66,6 +67,20 @@ The public edition is curated from a larger local course archive. It keeps autho
 | 09 | Integrated review | Student records, sorting, linked structures, theory |
 
 The detailed learning map and evidence boundaries are in [`docs/COURSE_MAP.md`](docs/COURSE_MAP.md).
+
+## Added laboratory evidence
+
+Lab 01 now includes its submitted three-page report, Typst source, and a rendered preview. The source documents the pointer, file-I/O, recursion, and Quick Sort exercises completed for the laboratory session. It remains in its original Vietnamese as a submitted academic artifact; its repository-facing description is English.
+
+<div align="center">
+  <a href="reports/BaoCao_Tuan1_LuongHaiLong_22207056.pdf">
+    <img src="assets/lab-01-report-preview.png" alt="Rendered first page of the Lab 01 submitted report" width="62%">
+  </a>
+  <br>
+  <sub>Lab 01 submitted report preview. Select the image to open the PDF.</sub>
+</div>
+
+Lab 02 includes a reproducible C11 source record in [`labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056`](labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056). Its bundled input is synthetic and preserves only the required field layout; the original source packet and report contain other students' records and are not republished.
 
 ## [Smart Campus Parking project](projects/smart-campus-parking)
 
@@ -120,7 +135,7 @@ Build outputs are written to `.build/` and are intentionally not tracked. See [`
 
 Repository prose, metadata, code-facing instructions, and custom SVG assets use US English. Submitted PDF reports remain in their original Vietnamese because they are immutable academic deliverables; their English scope and captions are provided in the surrounding Markdown.
 
-Lecturer-authored exam review and lecture decks are not redistributed here. [`docs/SOURCE_POLICY.md`](docs/SOURCE_POLICY.md) records what was inspected, included, consolidated, or withheld and why.
+Lecturer-authored exam review and lecture decks are not redistributed here. [`docs/COURSE_MATERIALS_REGISTER.md`](docs/COURSE_MATERIALS_REGISTER.md) and [`docs/SOURCE_POLICY.md`](docs/SOURCE_POLICY.md) record what was inspected, included, consolidated, or withheld and why.
 
 ## Academic use and authorship
 

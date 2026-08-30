@@ -11,8 +11,8 @@ The publication audit covered the root folder and every subfolder on 2026-08-24.
 | 965 files; 122.67 MiB | Reviewed by type, ownership, duplication, and reproducibility |
 | 147 byte-identical duplicate groups | Consolidated into one canonical copy where appropriate |
 | 24 executables and 21 log files | Replaced by source builds and reproducible receipts |
-| Lecturer exam and slide material | Withheld because no redistribution permission was recorded |
-| Other students' records and team roster data | Withheld from the public edition |
+| Lecturer exam, assignment, and slide material | Withheld because no redistribution permission was recorded |
+| Other students' records, presentation notes, and team roster data | Withheld from the public edition |
 | Private prompts, chat captures, and unrelated coursework | Kept outside repository scope |
 
 No individual file exceeded GitHub's 100 MiB object limit, so Git LFS is not required for the curated edition.
@@ -22,6 +22,7 @@ No individual file exceeded GitHub's 100 MiB object limit, so Git LFS is not req
 - authored C and C++ laboratory solutions;
 - sample data needed to reproduce program behavior;
 - final personal reports and their available Typst source;
+- Lab 02 C11 source with a synthetic replacement for the original peer-record input;
 - one canonical Smart Campus Parking source tree;
 - English documentation, visuals, build scripts, tests, and validation tools.
 
@@ -37,6 +38,8 @@ The retained PDF artifacts are fingerprinted in [`ARTIFACT_CHECKSUMS.sha256`](AR
 
 - lecturer-authored exam review and assignment PDFs;
 - eight lecturer/course lecture decks;
+- the raw Smart Campus Parking presentation deck because its notes and attribution include other team members;
+- raw Lab 02 report, archive, and input records because they contain other students' identifiers;
 - another student's standalone submission folder;
 - team rosters and other students' identifiers;
 - unrelated Artificial Intelligence coursework and style-reference material;
@@ -44,3 +47,5 @@ The retained PDF artifacts are fingerprinted in [`ARTIFACT_CHECKSUMS.sha256`](AR
 - executables, logs, preview renders, caches, and stale duplicate packages.
 
 These exclusions protect academic integrity, privacy, provenance, and repository clarity. They are not evidence that the local files were ignored during the audit.
+
+[`COURSE_MATERIALS_REGISTER.md`](COURSE_MATERIALS_REGISTER.md) maps the requested course materials to their public status and gives a short reason for each decision.

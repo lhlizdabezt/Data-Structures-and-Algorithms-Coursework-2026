@@ -40,6 +40,15 @@ PRIVATE_STUDENT_IDS = {
 }
 MARKDOWN_LINK = re.compile(r"!?(?:\[[^\]]*\])\(([^)]+)\)")
 SHA256_LINE = re.compile(r"^([0-9a-f]{64})  (.+)$")
+REQUIRED_PUBLIC_FILES = {
+    "docs/COURSE_MATERIALS_REGISTER.md",
+    "reports/BaoCao_Tuan1_LuongHaiLong_22207056.pdf",
+    "reports/BaoCao_Tuan1_LuongHaiLong_22207056.typ",
+    "assets/lab-01-report-preview.png",
+    "labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/README.md",
+    "labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/data/input.txt",
+    "labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/src/bai02.c",
+}
 
 
 def tracked_files() -> list[Path]:
@@ -145,6 +154,7 @@ def validate_artifact_checksums(errors: list[str]) -> None:
         errors.append("artifact checksum manifest is missing")
         return
 
+    entries: dict[str, str] = {}
     for line_number, line in enumerate(read_text(manifest).splitlines(), start=1):
         if not line.strip():
             continue
@@ -153,6 +163,7 @@ def validate_artifact_checksums(errors: list[str]) -> None:
             errors.append(f"invalid checksum entry at {manifest.relative_to(ROOT)}:{line_number}")
             continue
         expected, relative_name = match.groups()
+        entries[relative_name] = expected
         artifact = (ROOT / relative_name).resolve()
         try:
             artifact.relative_to(ROOT)
@@ -165,6 +176,26 @@ def validate_artifact_checksums(errors: list[str]) -> None:
         actual = hashlib.sha256(artifact.read_bytes()).hexdigest()
         if actual != expected:
             errors.append(f"checksum mismatch: {relative_name}")
+
+    lab01_report = "reports/BaoCao_Tuan1_LuongHaiLong_22207056.pdf"
+    if lab01_report not in entries:
+        errors.append("Lab 01 report is missing from the checksum manifest")
+
+
+def validate_public_materials(files: list[Path], errors: list[str]) -> None:
+    present = {path.relative_to(ROOT).as_posix() for path in files}
+    for relative_name in sorted(REQUIRED_PUBLIC_FILES - present):
+        errors.append(f"required public material is missing: {relative_name}")
+
+    lab02_input = ROOT / (
+        "labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/data/input.txt"
+    )
+    if lab02_input.is_file():
+        fields = [line.split(";") for line in read_text(lab02_input).splitlines() if line]
+        if len(fields) != 6 or any(len(row) != 4 for row in fields):
+            errors.append("Lab 02 synthetic input must contain six four-field records")
+        if any(not row[1].startswith("1000000") for row in fields):
+            errors.append("Lab 02 synthetic input must use non-identifying sample IDs")
 
 
 def validate_demo_evidence(errors: list[str]) -> None:
@@ -220,6 +251,7 @@ def main() -> int:
     validate_private_ids(files, errors)
     validate_markdown_links(files, errors)
     validate_svg_assets(files, errors)
+    validate_public_materials(files, errors)
     validate_artifact_checksums(errors)
     validate_demo_evidence(errors)
 

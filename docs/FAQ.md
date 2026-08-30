@@ -24,6 +24,10 @@ The current Windows toolchain does not provide the required ASan/UBSan runtime. 
 
 They are immutable copies of submitted academic reports. Repository-facing prose, captions, metadata, and custom visuals are English; the original-language reports remain unchanged to preserve submission fidelity.
 
+## Why are the original Lab 02 report and input not included?
+
+The original packet contains records belonging to other students. The repository instead includes the student's C11 source and a synthetic input file with the same required fields, so the program remains reproducible without exposing peer data.
+
 ## May I submit this code for my own class?
 
 No. Use it to study implementation choices and verification practices. Copying it into an active assessment would violate academic-integrity expectations.

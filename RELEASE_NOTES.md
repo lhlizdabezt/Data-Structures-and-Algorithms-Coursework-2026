@@ -1,5 +1,13 @@
 # Release Notes
 
+## v1.1.0 - Public-Safe Laboratory Evidence Expansion
+
+- Added the submitted Lab 01 report, Typst source, rendered preview, and SHA-256 entry.
+- Added a reproducible Lab 02 C11 source record with synthetic field-layout data and a deterministic run check.
+- Added a course-materials register that distinguishes included student evidence from lecturer-owned, private, generated, and unrelated local files.
+- Updated the repository map, course map, report count, checksums, and validation gates.
+- Kept the repaired fixed-geometry course banner unchanged; it retains opacity-only motion and reduced-motion support.
+
 ## v1.0.1 - Course Banner Layout Fix
 
 - Removed geometric motion that replaced the fixed positions of the four course-banner cards.
