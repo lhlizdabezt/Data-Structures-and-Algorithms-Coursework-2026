@@ -1,5 +1,10 @@
 # Release Notes
 
+## v1.1.3 - Parking relocation diagram
+
+- Shortened the target vehicle label to fit the narrow-lane diagram.
+- Rebuilt the 29-page report and updated its checksum.
+
 ## v1.1.2 - Smart Campus Parking team report
 
 - Published the 29-page team report, editable Typst source, and eight diagrams with English labels. The public report preserves the team bylines and omits student identifiers.

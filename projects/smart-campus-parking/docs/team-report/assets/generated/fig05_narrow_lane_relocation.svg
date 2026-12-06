@@ -32,7 +32,7 @@
 <text x="179" y="278" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">blocker</text>
 <rect x="229" y="220" width="84" height="78" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.1"/>
 <text x="271" y="250" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle">LM03</text>
-<text x="271" y="278" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">Student target</text>
+<text x="271" y="278" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">Target</text>
 <rect x="85" y="335" width="180" height="58" fill="#FFFFFF" stroke="#A24B00" stroke-width="2.2" stroke-dasharray="10 7"/>
 <text x="175" y="370" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#A24B00" text-anchor="middle">GV003: QUEUE</text>
 <text x="410" y="192" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Planned Stack</text>
