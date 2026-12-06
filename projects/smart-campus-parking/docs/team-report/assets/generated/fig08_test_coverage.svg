@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Requirements to tests coverage matrix for 24 regular and sanitized tests">
+<defs>
+<marker id="arrow-navy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#163A5F"/></marker>
+<marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#A24B00"/></marker>
+<marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#5F6B76"/></marker>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<line x1="30" y1="65" x2="1144" y2="65" stroke="#1F2933" stroke-width="1.7" fill="none"/>
+<line x1="30" y1="123" x2="1144" y2="123" stroke="#1F2933" stroke-width="1.7" fill="none"/>
+<line x1="30" y1="529" x2="1144" y2="529" stroke="#1F2933" stroke-width="1.7" fill="none"/>
+<line x1="280" y1="65" x2="280" y2="529" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="280" y1="65" x2="280" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="316" y1="65" x2="316" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="352" y1="65" x2="352" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="388" y1="65" x2="388" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="424" y1="65" x2="424" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="460" y1="65" x2="460" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="496" y1="65" x2="496" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="532" y1="65" x2="532" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="568" y1="65" x2="568" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="604" y1="65" x2="604" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="640" y1="65" x2="640" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="676" y1="65" x2="676" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="712" y1="65" x2="712" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="748" y1="65" x2="748" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="784" y1="65" x2="784" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="820" y1="65" x2="820" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="856" y1="65" x2="856" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="892" y1="65" x2="892" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="928" y1="65" x2="928" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="964" y1="65" x2="964" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="1000" y1="65" x2="1000" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="1036" y1="65" x2="1036" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="1072" y1="65" x2="1072" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="1108" y1="65" x2="1108" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="1144" y1="65" x2="1144" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="30" y1="181" x2="1144" y2="181" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="30" y1="239" x2="1144" y2="239" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="30" y1="297" x2="1144" y2="297" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="30" y1="355" x2="1144" y2="355" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="30" y1="413" x2="1144" y2="413" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="30" y1="471" x2="1144" y2="471" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<line x1="30" y1="529" x2="1144" y2="529" stroke="#D5DBE1" stroke-width="1" fill="none"/>
+<text x="40" y="103" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">Requirement / Risk</text>
+<text x="298.0" y="95" transform="rotate(-90 298.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T01</text>
+<text x="334.0" y="95" transform="rotate(-90 334.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T02</text>
+<text x="370.0" y="95" transform="rotate(-90 370.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T03</text>
+<text x="406.0" y="95" transform="rotate(-90 406.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T04</text>
+<text x="442.0" y="95" transform="rotate(-90 442.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T05</text>
+<text x="478.0" y="95" transform="rotate(-90 478.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T06</text>
+<text x="514.0" y="95" transform="rotate(-90 514.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T07</text>
+<text x="550.0" y="95" transform="rotate(-90 550.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T08</text>
+<text x="586.0" y="95" transform="rotate(-90 586.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T09</text>
+<text x="622.0" y="95" transform="rotate(-90 622.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T10</text>
+<text x="658.0" y="95" transform="rotate(-90 658.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T11</text>
+<text x="694.0" y="95" transform="rotate(-90 694.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T12</text>
+<text x="730.0" y="95" transform="rotate(-90 730.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T13</text>
+<text x="766.0" y="95" transform="rotate(-90 766.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T14</text>
+<text x="802.0" y="95" transform="rotate(-90 802.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T15</text>
+<text x="838.0" y="95" transform="rotate(-90 838.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T16</text>
+<text x="874.0" y="95" transform="rotate(-90 874.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T17</text>
+<text x="910.0" y="95" transform="rotate(-90 910.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T18</text>
+<text x="946.0" y="95" transform="rotate(-90 946.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T19</text>
+<text x="982.0" y="95" transform="rotate(-90 982.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T20</text>
+<text x="1018.0" y="95" transform="rotate(-90 1018.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T21</text>
+<text x="1054.0" y="95" transform="rotate(-90 1054.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T22</text>
+<text x="1090.0" y="95" transform="rotate(-90 1090.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T23</text>
+<text x="1126.0" y="95" transform="rotate(-90 1126.0 95)" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle" dominant-baseline="central">T24</text>
+<text x="40" y="158.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="start">ADT / Sorting</text>
+<circle cx="298.0" cy="152.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="334.0" cy="152.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="370.0" cy="152.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="406.0" cy="152.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="442.0" cy="152.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="478.0" cy="152.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="514.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="550.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="586.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="622.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="658.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="694.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="730.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="766.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="802.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="838.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="874.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="910.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="946.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="982.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1018.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1054.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1090.0" cy="152.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1126.0" cy="152.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<text x="40" y="216.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="start">Data / Fees</text>
+<circle cx="298.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="334.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="370.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="406.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="442.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="478.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="514.0" cy="210.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="550.0" cy="210.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="586.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="622.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="658.0" cy="210.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="694.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="730.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="766.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="802.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="838.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="874.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="910.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="946.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="982.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1018.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1054.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1090.0" cy="210.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1126.0" cy="210.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<text x="40" y="274.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="start">Graph / Routing</text>
+<circle cx="298.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="334.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="370.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="406.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="442.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="478.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="514.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="550.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="586.0" cy="268.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="622.0" cy="268.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="658.0" cy="268.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="694.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="730.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="766.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="802.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="838.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="874.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="910.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="946.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="982.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1018.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1054.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1090.0" cy="268.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1126.0" cy="268.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<text x="40" y="332.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="start">Check-in / Queue</text>
+<circle cx="298.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="334.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="370.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="406.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="442.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="478.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="514.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="550.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="586.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="622.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="658.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="694.0" cy="326.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="730.0" cy="326.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="766.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="802.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="838.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="874.0" cy="326.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="910.0" cy="326.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="946.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="982.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1018.0" cy="326.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1054.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1090.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1126.0" cy="326.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<text x="40" y="390.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="start">Relocation / State</text>
+<circle cx="298.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="334.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="370.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="406.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="442.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="478.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="514.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="550.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="586.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="622.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="658.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="694.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="730.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="766.0" cy="384.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="802.0" cy="384.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="838.0" cy="384.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="874.0" cy="384.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="910.0" cy="384.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="946.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="982.0" cy="384.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1018.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1054.0" cy="384.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1090.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1126.0" cy="384.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<text x="40" y="448.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="start">Fuzzy Search / History</text>
+<circle cx="298.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="334.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="370.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="406.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="442.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="478.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="514.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="550.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="586.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="622.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="658.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="694.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="730.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="766.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="802.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="838.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="874.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="910.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="946.0" cy="442.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="982.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1018.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1054.0" cy="442.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1090.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1126.0" cy="442.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<text x="40" y="506.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="start">Scenario / Invariant</text>
+<circle cx="298.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="334.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="370.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="406.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="442.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="478.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="514.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="550.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="586.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="622.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="658.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="694.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="730.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="766.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="802.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="838.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="874.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="910.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="946.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="982.0" cy="500.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1018.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<circle cx="1054.0" cy="500.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1090.0" cy="500.0" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<circle cx="1126.0" cy="500.0" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<line x1="30" y1="610" x2="1170" y2="610" stroke="#1F2933" stroke-width="1.7" fill="none"/>
+<line x1="30" y1="668" x2="1170" y2="668" stroke="#D5DBE1" stroke-width="1.2" fill="none"/>
+<line x1="30" y1="726" x2="1170" y2="726" stroke="#1F2933" stroke-width="1.7" fill="none"/>
+<text x="45" y="648" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">Standard Build</text>
+<text x="330" y="648" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#163A5F" text-anchor="start">24 / 24 PASS</text>
+<text x="560" y="648" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="start">Behavior and invariant checks</text>
+<text x="45" y="706" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">ASan + UBSan</text>
+<text x="330" y="706" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#9A6717" text-anchor="start">NOT_PROVIDED</text>
+<text x="560" y="706" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="start">Sanitizer runtime unavailable</text>
+<circle cx="55" cy="770" r="8" fill="#163A5F" stroke="#163A5F" stroke-width="1"/>
+<text x="75" y="776" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="start">Test covers the requirement</text>
+<circle cx="600" cy="770" r="3" fill="#D5DBE1" stroke="#D5DBE1" stroke-width="1"/>
+<text x="620" y="776" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#5F6B76" text-anchor="start">Outside the test's primary scope</text>
+</svg>

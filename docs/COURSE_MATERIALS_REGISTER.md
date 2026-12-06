@@ -12,7 +12,7 @@ This register records the public status of the requested local coursework materi
 | Lecturer lab PDFs and exam-review PDF | Withheld | Course scope was inspected; lecturer ownership and public redistribution permission are not documented. |
 | Lecturer slide decks | Withheld | Indexed only for course coverage. They are not the student's authored work and no redistribution permission is recorded. |
 | Smart Campus Parking public edition | Included | Canonical roster-free C++17 source, tests, visual evidence, and documentation in [`projects/smart-campus-parking`](../projects/smart-campus-parking). |
-| Raw Smart Campus presentation deck | Withheld | Speaker notes and attribution identify other team members; the public project edition preserves the engineering evidence without that information. |
+| Smart Campus Parking report and defense deck | Included, curated public copies | [Report](../projects/smart-campus-parking/docs/Smart-Campus-Parking-Report.pdf), [Typst source](../projects/smart-campus-parking/docs/team-report/main.typ), and [editable slides](../projects/smart-campus-parking/docs/Smart-Campus-Parking-Defense.pptx). The report preserves team credit and withholds student IDs. |
 | Raw Lab 02 archive, report, and input | Withheld | They contain other students' identifying records. The public source record uses synthetic data instead. |
 | Executables, logs, preview caches, editor settings, and release staging | Excluded | Generated, local-only, or unrelated material is rebuilt or documented rather than uploaded. |
 | Other students' folders and unrelated coursework | Excluded | Outside the maintainer's authorship and this repository's Data Structures and Algorithms scope. |

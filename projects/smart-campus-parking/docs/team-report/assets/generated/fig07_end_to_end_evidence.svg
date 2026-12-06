@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Component data flow and evidence provenance for the parking system">
+<defs>
+<marker id="arrow-navy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#163A5F"/></marker>
+<marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#A24B00"/></marker>
+<marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#5F6B76"/></marker>
+</defs>
+<rect width="1200" height="720" fill="#FFFFFF"/>
+<text x="55" y="45" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#5F6B76" text-anchor="start">Inputs</text>
+<rect x="45" y="75" width="210" height="72" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.3"/>
+<text x="150.0" y="105.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">nodes.csv</text>
+<text x="150.0" y="133.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">edges.csv</text>
+<rect x="45" y="185" width="210" height="72" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.3"/>
+<text x="150.0" y="229.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">camera_logs.csv</text>
+<rect x="45" y="295" width="210" height="72" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.3"/>
+<text x="150.0" y="339.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Entry / Exit requests</text>
+<text x="365" y="45" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#5F6B76" text-anchor="start">C++17 Processing</text>
+<rect x="330" y="75" width="250" height="72" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.3"/>
+<text x="455.0" y="119.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Load and validate inputs</text>
+<rect x="330" y="185" width="250" height="72" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.3"/>
+<text x="455.0" y="215.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Weighted graph</text>
+<text x="455.0" y="243.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">BFS / Dijkstra</text>
+<rect x="330" y="295" width="250" height="72" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.3"/>
+<text x="455.0" y="325.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Session hash table</text>
+<text x="455.0" y="353.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Queue / Heap / Stack</text>
+<rect x="330" y="390" width="250" height="96" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.3"/>
+<text x="455.0" y="418.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Fuzzy Search</text>
+<text x="455.0" y="446.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Levenshtein</text>
+<text x="455.0" y="474.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Merge Sort</text>
+<rect x="650" y="170" width="300" height="200" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.3"/>
+<text x="800.0" y="236.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Transactions</text>
+<text x="800.0" y="264.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">validate -&gt; route</text>
+<text x="800.0" y="292.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">-&gt; decide -&gt; commit</text>
+<text x="800.0" y="320.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">-&gt; rollback</text>
+<text x="1025" y="45" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#5F6B76" text-anchor="middle">Verified Outputs</text>
+<rect x="985" y="75" width="185" height="72" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.3"/>
+<text x="1077.5" y="105.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Spaces and</text>
+<text x="1077.5" y="133.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">active sessions</text>
+<rect x="985" y="185" width="185" height="72" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.3"/>
+<text x="1077.5" y="215.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Queue /</text>
+<text x="1077.5" y="243.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">relocation plan</text>
+<rect x="985" y="295" width="185" height="72" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.3"/>
+<text x="1077.5" y="339.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">History and fees</text>
+<rect x="985" y="405" width="185" height="72" fill="#FFFFFF" stroke="#1F2933" stroke-width="2.3"/>
+<text x="1077.5" y="435.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Invariant</text>
+<text x="1077.5" y="463.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">checks</text>
+<line x1="255" y1="111" x2="330" y2="111" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="455" y1="147" x2="455" y2="182" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<path d="M 255 221 L 292 221 L 292 441 L 327 441" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<path d="M 255 331 L 295 331 L 295 331 L 330 331" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="580" y1="221" x2="650" y2="221" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="580" y1="331" x2="650" y2="290" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="580" y1="438" x2="650" y2="331" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="950" y1="221" x2="985" y2="111" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="950" y1="255" x2="985" y2="221" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="950" y1="292" x2="985" y2="331" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="950" y1="326" x2="985" y2="441" stroke="#163A5F" stroke-width="2.6" fill="none" marker-end="url(#arrow-navy)"/>
+<line x1="45" y1="550" x2="1170" y2="550" stroke="#D5DBE1" stroke-width="1.5" fill="none"/>
+<text x="55" y="587" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#5F6B76" text-anchor="start">Evidence Chain</text>
+<rect x="102" y="605" width="156" height="68" fill="#FFFFFF" stroke="#A24B00" stroke-width="2.3" stroke-dasharray="10 7"/>
+<text x="180.0" y="633.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">CSV</text>
+<text x="180.0" y="661.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">inputs</text>
+<rect x="327" y="605" width="156" height="68" fill="#FFFFFF" stroke="#A24B00" stroke-width="2.3" stroke-dasharray="10 7"/>
+<text x="405.0" y="633.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Live demo</text>
+<text x="405.0" y="661.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">run</text>
+<rect x="552" y="605" width="156" height="68" fill="#FFFFFF" stroke="#A24B00" stroke-width="2.3" stroke-dasharray="10 7"/>
+<text x="630.0" y="633.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">24 tests</text>
+<text x="630.0" y="661.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">standard build</text>
+<rect x="777" y="605" width="156" height="68" fill="#FFFFFF" stroke="#A24B00" stroke-width="2.3" stroke-dasharray="10 7"/>
+<text x="855.0" y="633.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Sanitizer</text>
+<text x="855.0" y="661.0" font-family="Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#9A6717" text-anchor="middle">NOT_PROVIDED</text>
+<rect x="1002" y="605" width="156" height="68" fill="#FFFFFF" stroke="#A24B00" stroke-width="2.3" stroke-dasharray="10 7"/>
+<text x="1080.0" y="633.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">Tables and figures</text>
+<text x="1080.0" y="661.0" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#1F2933" text-anchor="middle">in report</text>
+<line x1="258" y1="639" x2="327" y2="639" stroke="#A24B00" stroke-width="2.5" fill="none" stroke-dasharray="10 7" marker-end="url(#arrow-orange)"/>
+<line x1="483" y1="639" x2="552" y2="639" stroke="#A24B00" stroke-width="2.5" fill="none" stroke-dasharray="10 7" marker-end="url(#arrow-orange)"/>
+<line x1="708" y1="639" x2="777" y2="639" stroke="#A24B00" stroke-width="2.5" fill="none" stroke-dasharray="10 7" marker-end="url(#arrow-orange)"/>
+<line x1="933" y1="639" x2="1002" y2="639" stroke="#A24B00" stroke-width="2.5" fill="none" stroke-dasharray="10 7" marker-end="url(#arrow-orange)"/>
+</svg>

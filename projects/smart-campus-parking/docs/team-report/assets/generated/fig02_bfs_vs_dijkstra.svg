@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-label="BFS and Dijkstra compared on one weighted graph">
+<defs>
+<marker id="arrow-navy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#163A5F"/></marker>
+<marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#A24B00"/></marker>
+<marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#5F6B76"/></marker>
+</defs>
+<rect width="1200" height="690" fill="#FFFFFF"/>
+<path d="M 135 245 C 390 50, 810 50, 1065 245" stroke="#A24B00" stroke-width="5" fill="none" stroke-dasharray="16 10"/>
+<line x1="135" y1="245" x2="410" y2="390" stroke="#163A5F" stroke-width="5" fill="none"/>
+<line x1="410" y1="390" x2="760" y2="390" stroke="#163A5F" stroke-width="5" fill="none"/>
+<line x1="760" y1="390" x2="1065" y2="245" stroke="#163A5F" stroke-width="5" fill="none"/>
+<polygon points="83,217 173,217 187,245 173,273 83,273" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.8"/>
+<text x="135" y="252" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">GATE_A</text>
+<circle cx="410" cy="390" r="31" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.8"/>
+<text x="410" y="397" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">J0</text>
+<circle cx="760" cy="390" r="31" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.8"/>
+<text x="760" y="397" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">JL</text>
+<rect x="1017" y="220" width="96" height="50" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.5"/>
+<text x="1065" y="252" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">LM01</text>
+<rect x="565.0" y="88" width="70" height="28" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="600" y="109" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#A24B00" text-anchor="middle">20 m</text>
+<rect x="236.5" y="306" width="57" height="28" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="265" y="327" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#163A5F" text-anchor="middle">5 m</text>
+<rect x="556.5" y="374" width="57" height="28" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="585" y="395" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#163A5F" text-anchor="middle">3 m</text>
+<rect x="891.5" y="306" width="57" height="28" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="920" y="327" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#163A5F" text-anchor="middle">2 m</text>
+<line x1="95" y1="480" x2="170" y2="480" stroke="#A24B00" stroke-width="4" fill="none" stroke-dasharray="16 10"/>
+<text x="188" y="487" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="start">BFS: fewest edges</text>
+<line x1="565" y1="480" x2="640" y2="480" stroke="#163A5F" stroke-width="4" fill="none"/>
+<text x="658" y="487" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="start">Dijkstra: lowest total weight</text>
+<line x1="60" y1="525" x2="60" y2="681" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="250" y1="525" x2="250" y2="681" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="470" y1="525" x2="470" y2="681" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="890" y1="525" x2="890" y2="681" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="1010" y1="525" x2="1010" y2="681" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="1140" y1="525" x2="1140" y2="681" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="60" y1="525" x2="1140" y2="525" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="60" y1="577" x2="1140" y2="577" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="60" y1="629" x2="1140" y2="629" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<line x1="60" y1="681" x2="1140" y2="681" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<text x="155.0" y="559" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle">Algorithm</text>
+<text x="360.0" y="559" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle">Objective</text>
+<text x="680.0" y="559" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle">Route</text>
+<text x="950.0" y="559" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle">Edges</text>
+<text x="1075.0" y="559" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="middle">Meters</text>
+<text x="155.0" y="611" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">BFS</text>
+<text x="360.0" y="611" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">Fewest edges</text>
+<text x="680.0" y="611" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">GATE_A -&gt; LM01</text>
+<text x="950.0" y="611" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">1</text>
+<text x="1075.0" y="611" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">20</text>
+<text x="155.0" y="663" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Dijkstra</text>
+<text x="360.0" y="663" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">Shortest distance</text>
+<text x="680.0" y="663" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">GATE_A -&gt; J0 -&gt; JL -&gt; LM01</text>
+<text x="950.0" y="663" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">3</text>
+<text x="1075.0" y="663" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">10</text>
+</svg>

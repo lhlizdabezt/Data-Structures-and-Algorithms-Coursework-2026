@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-label="Relocation plan confirm revalidate commit or rollback sequence">
+<defs>
+<marker id="arrow-navy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#163A5F"/></marker>
+<marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#A24B00"/></marker>
+<marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#5F6B76"/></marker>
+</defs>
+<rect width="1200" height="780" fill="#FFFFFF"/>
+<rect x="30" y="28" width="200" height="54" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.2"/>
+<text x="130" y="62" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Dispatcher</text>
+<line x1="130" y1="82" x2="130" y2="735" stroke="#9AA5B1" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<rect x="300" y="28" width="200" height="54" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.2"/>
+<text x="400" y="62" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Priority Queue</text>
+<line x1="400" y1="82" x2="400" y2="735" stroke="#9AA5B1" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<rect x="590" y="28" width="200" height="54" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.2"/>
+<text x="690" y="62" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Lane Stack</text>
+<line x1="690" y1="82" x2="690" y2="735" stroke="#9AA5B1" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<rect x="910" y="28" width="200" height="54" fill="#FFFFFF" stroke="#163A5F" stroke-width="2.2"/>
+<text x="1010" y="62" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2933" text-anchor="middle">Session Index</text>
+<line x1="1010" y1="82" x2="1010" y2="735" stroke="#9AA5B1" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<line x1="130" y1="125" x2="400" y2="125" stroke="#163A5F" stroke-width="2.5" fill="none" marker-end="url(#arrow-navy)"/>
+<text x="265.0" y="115" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">1. Select priority request</text>
+<line x1="400" y1="175" x2="130" y2="175" stroke="#5F6B76" stroke-width="2.5" fill="none" stroke-dasharray="8 6" marker-end="url(#arrow-orange)"/>
+<text x="265.0" y="165" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">Candidate and priority</text>
+<line x1="130" y1="230" x2="690" y2="230" stroke="#163A5F" stroke-width="2.5" fill="none" marker-end="url(#arrow-navy)"/>
+<text x="410.0" y="220" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">2. Plan PUSH: LM01, LM02</text>
+<line x1="690" y1="280" x2="130" y2="280" stroke="#5F6B76" stroke-width="2.5" fill="none" stroke-dasharray="8 6" marker-end="url(#arrow-orange)"/>
+<text x="410.0" y="270" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">plan = MOVE-0001</text>
+<line x1="130" y1="335" x2="1010" y2="335" stroke="#163A5F" stroke-width="2.5" fill="none" marker-end="url(#arrow-navy)"/>
+<text x="570.0" y="325" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">3. CONFIRM: lock plan</text>
+<line x1="1010" y1="385" x2="130" y2="385" stroke="#5F6B76" stroke-width="2.5" fill="none" stroke-dasharray="8 6" marker-end="url(#arrow-orange)"/>
+<text x="570.0" y="375" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">4. Recheck sessions, spaces, and demand</text>
+<rect x="35" y="425" width="1130" height="285" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.8"/>
+<rect x="35" y="425" width="150" height="38" fill="#F4F6F8" stroke="#1F2933" stroke-width="1.5"/>
+<text x="55" y="451" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2933" text-anchor="start">alt</text>
+<text x="205" y="451" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#163A5F" text-anchor="start">[validation passed]</text>
+<line x1="130" y1="495" x2="1010" y2="495" stroke="#163A5F" stroke-width="2.5" fill="none" marker-end="url(#arrow-navy)"/>
+<text x="570.0" y="485" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">5a. COMMIT: student to Holding, GV003 to LM03</text>
+<line x1="130" y1="545" x2="690" y2="545" stroke="#163A5F" stroke-width="2.5" fill="none" marker-end="url(#arrow-navy)"/>
+<text x="410.0" y="535" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">5b. POP: LM02, LM01</text>
+<line x1="1010" y1="590" x2="130" y2="590" stroke="#5F6B76" stroke-width="2.5" fill="none" stroke-dasharray="8 6" marker-end="url(#arrow-orange)"/>
+<text x="570.0" y="580" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">State consistent</text>
+<line x1="35" y1="620" x2="1165" y2="620" stroke="#1F2933" stroke-width="1.5" fill="none"/>
+<text x="55" y="650" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#A24B00" text-anchor="start">[validation failed]</text>
+<line x1="130" y1="685" x2="1010" y2="685" stroke="#A24B00" stroke-width="2.5" fill="none" stroke-dasharray="10 7" marker-end="url(#arrow-orange)"/>
+<text x="570.0" y="675" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#1F2933" text-anchor="middle">ROLLBACK: preserve current state</text>
+<text x="45" y="752" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#5F6B76" text-anchor="start" font-style="italic">Persistent changes follow confirmation and validation.</text>
+</svg>

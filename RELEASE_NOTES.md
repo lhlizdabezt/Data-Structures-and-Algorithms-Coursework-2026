@@ -1,5 +1,10 @@
 # Release Notes
 
+## v1.1.2 - Smart Campus Parking team report
+
+- Published the 29-page team report, editable Typst source, and eight diagrams with English labels. The public report preserves the team bylines and omits student identifiers.
+- Linked the project report and rebuild command from both READMEs.
+
 ## v1.1.1 - Smart Campus Parking defense presentation
 
 - Added the original 12-slide team deck with editable slide objects and speaker notes.

@@ -24,7 +24,7 @@ The public edition is curated from a larger local course archive. It keeps autho
 |---|---:|---|
 | Foundation labs | 9 C11 programs compile with strict warnings | `pwsh ./build_all.ps1` |
 | Advanced submissions | 7 focused C/C++ exercises and reports | See [`labs/advanced`](labs/advanced) |
-| Retained reports | 8 PDFs, 94 pages, SHA-256 fingerprinted | [`docs/ARTIFACT_CHECKSUMS.sha256`](docs/ARTIFACT_CHECKSUMS.sha256) |
+| Retained reports | 9 PDFs, 123 pages, SHA-256 fingerprinted | [`docs/ARTIFACT_CHECKSUMS.sha256`](docs/ARTIFACT_CHECKSUMS.sha256) |
 | Publication boundaries | Handouts, lecturer slides, raw team material, binaries, and peer data withheld | [`docs/COURSE_MATERIALS_REGISTER.md`](docs/COURSE_MATERIALS_REGISTER.md) |
 | Smart Campus Parking | 24/24 C++ unit tests pass | `pwsh ./verify_all.ps1` |
 | Route comparison | BFS: 20 m; Dijkstra: 10 m | Project deterministic demo |
@@ -84,9 +84,11 @@ Lab 02 includes a reproducible C11 source record in [`labs/advanced/Bai02_BatBuo
 
 ## [Smart Campus Parking project](projects/smart-campus-parking)
 
-Smart Campus Parking is an academic simulation developed by Group 08 for class `24DTV_DKD2`. Lương Hải Long is one team member; this repository does not claim sole authorship. The public edition withholds the roster and student identifiers.
+Smart Campus Parking is an academic simulation developed by Group 08 for class `24DTV_DKD2`. Lương Hải Long is one team member; this repository does not claim sole authorship. The C++ and web snapshots omit the roster. The report credits the team and withholds student identifiers.
 
 The team's [12-slide defense deck](projects/smart-campus-parking/docs/Smart-Campus-Parking-Defense.pptx) preserves the original Vietnamese presentation and speaker notes. It explains how the implementation uses hash tables, linked queues and stacks, and a binary min-heap alongside a weighted graph. Photo attribution appears in the [project README](projects/smart-campus-parking#defense-presentation).
+
+The [29-page team report](projects/smart-campus-parking/docs/Smart-Campus-Parking-Report.pdf) documents routing, relocation, and test coverage. The public edition retains the submitted Vietnamese prose and uses English diagram labels. Rebuild it from the [Typst source](projects/smart-campus-parking/docs/team-report/main.typ).
 
 The C++17 core implements:
 
@@ -135,7 +137,7 @@ Build outputs are written to `.build/` and are intentionally not tracked. See [`
 
 ## Reports and original-language artifacts
 
-Repository prose, metadata, code-facing instructions, and custom SVG assets use US English. Submitted PDF reports remain in their original Vietnamese because they are immutable academic deliverables; their English scope and captions are provided in the surrounding Markdown.
+Repository prose, metadata, code-facing instructions, and custom SVG assets use US English. Submitted reports retain their Vietnamese prose. The surrounding English documentation describes their scope, and the Smart Campus Parking report includes English diagram labels.
 
 Lecturer-authored exam review and lecture decks are not redistributed here. [`docs/COURSE_MATERIALS_REGISTER.md`](docs/COURSE_MATERIALS_REGISTER.md) and [`docs/SOURCE_POLICY.md`](docs/SOURCE_POLICY.md) record what was inspected, included, consolidated, or withheld and why.
 

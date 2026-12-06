@@ -14,6 +14,18 @@ The [editable PowerPoint deck](docs/Smart-Campus-Parking-Defense.pptx) walks thr
 
 The cover includes a resized aerial parking lot photograph by Gabriel Picard, shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The university mark identifies the course institution. [Photograph source](https://commons.wikimedia.org/wiki/File:Aerial_view_of_an_empty_car_parking_lot.jpg) · [University visual identity](https://hcmus.edu.vn/he-thong-nhan-dien-thuong-hieu/)
 
+## Team report
+
+The [29-page report](docs/Smart-Campus-Parking-Report.pdf) covers check-in, routing, relocation, noisy plate search, and the 24-test verification matrix. The public copy preserves the team bylines and the Vietnamese submission prose, with English labels in all eight diagrams. Institutional student IDs are withheld.
+
+![Weighted parking graph showing a direct 20-meter link and alternative connections](docs/team-report/assets/generated/fig01_parking_topology.svg)
+
+Rebuild the report from this directory with Typst. The source uses Times New Roman and DejaVu Sans Mono.
+
+```bash
+typst compile docs/team-report/main.typ Smart-Campus-Parking-Report.pdf
+```
+
 ## Quality status
 
 - Builds cleanly with `-Wall -Wextra -Wpedantic -Wconversion -Wshadow`.

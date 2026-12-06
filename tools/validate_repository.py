@@ -45,6 +45,8 @@ REQUIRED_PUBLIC_FILES = {
     "reports/BaoCao_Tuan1_LuongHaiLong_22207056.pdf",
     "reports/BaoCao_Tuan1_LuongHaiLong_22207056.typ",
     "assets/lab-01-report-preview.png",
+    "projects/smart-campus-parking/docs/Smart-Campus-Parking-Report.pdf",
+    "projects/smart-campus-parking/docs/team-report/main.typ",
     "labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/README.md",
     "labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/data/input.txt",
     "labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/src/bai02.c",
