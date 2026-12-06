@@ -1,5 +1,10 @@
 # Release Notes
 
+## v1.1.1 - Smart Campus Parking defense presentation
+
+- Added the original 12-slide team deck with editable slide objects and speaker notes.
+- Linked the deck from the repository and project READMEs and verified the cover photograph's attribution.
+
 ## v1.1.0 - Public-Safe Laboratory Evidence Expansion
 
 - Added the submitted Lab 01 report, Typst source, rendered preview, and SHA-256 entry.

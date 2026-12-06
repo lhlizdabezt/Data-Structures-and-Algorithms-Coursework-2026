@@ -86,6 +86,8 @@ Lab 02 includes a reproducible C11 source record in [`labs/advanced/Bai02_BatBuo
 
 Smart Campus Parking is an academic simulation developed by Group 08 for class `24DTV_DKD2`. Lương Hải Long is one team member; this repository does not claim sole authorship. The public edition withholds the roster and student identifiers.
 
+The team's [12-slide defense deck](projects/smart-campus-parking/docs/Smart-Campus-Parking-Defense.pptx) preserves the original Vietnamese presentation and speaker notes. It explains how the implementation uses hash tables, linked queues and stacks, and a binary min-heap alongside a weighted graph. Photo attribution appears in the [project README](projects/smart-campus-parking#defense-presentation).
+
 The C++17 core implements:
 
 - separate-chaining Hash Tables for card/session and plate/card indices;

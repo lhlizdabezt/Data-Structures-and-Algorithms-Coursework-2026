@@ -8,6 +8,12 @@ queues vehicles when the parking facility is full, finds routes to available
 spaces, searches noisy camera logs for license plates, and handles student
 overflow parking in the Lecturer zone.
 
+## Defense presentation
+
+The [editable PowerPoint deck](docs/Smart-Campus-Parking-Defense.pptx) walks through the parking workflow, data structure choices, weighted route comparison, and validation evidence across 12 slides. Open it in PowerPoint or LibreOffice Impress. The submitted slides and speaker notes are in Vietnamese.
+
+The cover includes a resized aerial parking lot photograph by Gabriel Picard, shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The university mark identifies the course institution. [Photograph source](https://commons.wikimedia.org/wiki/File:Aerial_view_of_an_empty_car_parking_lot.jpg) · [University visual identity](https://hcmus.edu.vn/he-thong-nhan-dien-thuong-hieu/)
+
 ## Quality status
 
 - Builds cleanly with `-Wall -Wextra -Wpedantic -Wconversion -Wshadow`.
