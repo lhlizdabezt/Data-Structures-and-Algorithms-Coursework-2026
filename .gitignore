@@ -17,3 +17,4 @@ __pycache__/
 .mypy_cache/
 .idea/
 .vscode/
+labs/foundations/Bai_*/outputs/

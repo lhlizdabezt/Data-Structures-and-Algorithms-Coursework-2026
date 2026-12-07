@@ -1,7 +1,0 @@
-apple
-apricot
-banana
-grape
-kiwi
-mango
-orange
