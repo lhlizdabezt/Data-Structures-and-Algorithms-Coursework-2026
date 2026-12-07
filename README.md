@@ -16,7 +16,7 @@
 
 This repository presents verified coursework from the Data Structures and Algorithms laboratory at VNUHCM-University of Science. It combines nine C11 foundation labs, seven advanced student submissions, reproducible reports, and a C++17 Smart Campus Parking team project.
 
-The public edition is curated from a larger local course archive. It keeps authored solutions and reproducible evidence while excluding lecturer-owned exam papers and slides, duplicate drafts, binaries, logs, private prompts, and other students' identifying records.
+This edition includes authored solutions and reproducible evidence. The foundation lab and Lab 02 search examples use synthetic student fixtures. Course handouts, binaries, and generated logs are outside the repository.
 
 ## Verified snapshot
 
@@ -24,7 +24,7 @@ The public edition is curated from a larger local course archive. It keeps autho
 |---|---:|---|
 | Foundation labs | 9 C11 programs compile with strict warnings | `pwsh ./build_all.ps1` |
 | Advanced submissions | 7 focused C/C++ exercises and reports | See [`labs/advanced`](labs/advanced) |
-| Retained reports | 9 PDFs, 123 pages, SHA-256 fingerprinted | [`docs/ARTIFACT_CHECKSUMS.sha256`](docs/ARTIFACT_CHECKSUMS.sha256) |
+| Retained reports | 11 PDFs, 144 pages, SHA-256 fingerprinted | [`docs/ARTIFACT_CHECKSUMS.sha256`](docs/ARTIFACT_CHECKSUMS.sha256) |
 | Publication boundaries | Handouts, lecturer slides, raw team material, binaries, and peer data withheld | [`docs/COURSE_MATERIALS_REGISTER.md`](docs/COURSE_MATERIALS_REGISTER.md) |
 | Smart Campus Parking | 24/24 C++ unit tests pass | `pwsh ./verify_all.ps1` |
 | Route comparison | BFS: 20 m; Dijkstra: 10 m | Project deterministic demo |
@@ -80,7 +80,9 @@ Lab 01 now includes its submitted three-page report, Typst source, and a rendere
   <sub>Lab 01 submitted report preview. Select the image to open the PDF.</sub>
 </div>
 
-Lab 02 includes a reproducible C11 source record in [`labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056`](labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056). Its bundled input is synthetic and preserves only the required field layout; the original source packet and report contain other students' records and are not republished.
+The [Lab 02 searching report](labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/lab-02-searching-report.pdf) explains increasing-run detection, record parsing, insertion sort, and binary search. The [C11 example](labs/advanced/Bai02_BatBuoc3_NangCao_LuongHaiLong_22207056/README.md) reproduces the reported results with synthetic student records.
+
+The [Labs 02–09 technical report](reports/labs-02-to-09-technical-report.pdf) adds the algorithm walkthroughs, correctness arguments, complexity analysis, and execution results behind the [shorter lab summaries](reports/BaoCao_Form_Bai02_Bai09_TongHop_LuongHaiLong_22207056.pdf). The [editable Typst source](reports/labs-02-to-09-technical-report.typ) preserves the original technical prose. To rebuild the PDF from the repository root, run `typst compile --pdf-standard a-2u reports/labs-02-to-09-technical-report.typ reports/labs-02-to-09-technical-report.pdf`.
 
 ## [Smart Campus Parking project](projects/smart-campus-parking)
 

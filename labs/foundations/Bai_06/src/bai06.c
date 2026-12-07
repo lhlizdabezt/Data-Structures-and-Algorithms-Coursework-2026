@@ -1,6 +1,6 @@
 /*
  * Lab 06 - Sorting Linked Lists
- * Student: Luong Hai Long - Student ID: 22207056
+ * Student: Luong Hai Long
  *
  * Each run loads data/data.txt, sorts a fresh list, and writes each
  * algorithm's result to the outputs directory.

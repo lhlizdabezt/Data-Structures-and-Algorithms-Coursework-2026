@@ -22,11 +22,11 @@ The current Windows toolchain does not provide the required ASan/UBSan runtime. 
 
 ## Why are some PDFs in Vietnamese?
 
-They are immutable copies of submitted academic reports. Repository-facing prose, captions, metadata, and custom visuals are English; the original-language reports remain unchanged to preserve submission fidelity.
+They preserve the language of the academic submissions. The repository guides and custom visuals use American English. Public copies may replace student records with synthetic examples.
 
-## Why are the original Lab 02 report and input not included?
+## What data does the Lab 02 example use?
 
-The original packet contains records belonging to other students. The repository instead includes the student's C11 source and a synthetic input file with the same required fields, so the program remains reproducible without exposing peer data.
+The Lab 02 report and C11 example use synthetic records with the original file structure. The submitted input file remains local because it contains student information.
 
 ## May I submit this code for my own class?
 

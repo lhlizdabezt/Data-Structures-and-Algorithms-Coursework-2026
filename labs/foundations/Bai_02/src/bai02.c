@@ -251,7 +251,7 @@ int main(void) {
     find_by_gpa(students, student_count, 8.20f);
 
     qsort(students, (size_t)student_count, sizeof(Student), compare_student_id_qsort);
-    const char *target_id = "22207056";
+    const char *target_id = "10000006";
     int pos = binary_search_id(students, student_count, target_id);
     printf("\nBinary search for student ID %s:\n", target_id);
     if (pos >= 0) {

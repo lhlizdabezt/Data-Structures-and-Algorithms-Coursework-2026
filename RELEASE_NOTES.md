@@ -1,5 +1,10 @@
 # Release Notes
 
+## v1.1.4 - Searching and algorithm reports
+
+- Published the five-page Lab 02 searching report and the sixteen-page Labs 02–09 technical report with editable Typst source.
+- Verified the advanced search output and replaced student identifiers, names, and dates with sample values in the foundation labs.
+
 ## v1.1.3 - Parking relocation diagram
 
 - Shortened the target vehicle label to fit the narrow-lane diagram.

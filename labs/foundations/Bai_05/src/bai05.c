@@ -307,10 +307,10 @@ static void demo_singly_list(void) {
     LIST l;
     InitList(&l);
 
-    Student a = make_student("22207056", "Luong Hai Long", 20, 7, 2004, 8.2f);
-    Student b = make_student("22207011", "Nguyen An", 2, 1, 2003, 7.4f);
-    Student c = make_student("22207099", "Tran Binh", 15, 9, 2004, 8.9f);
-    Student d = make_student("22207022", "Pham Chi", 30, 12, 2002, 6.9f);
+    Student a = make_student("10000006", "Student 06", 9, 5, 2005, 8.2f);
+    Student b = make_student("10000002", "Student 02", 22, 10, 2003, 7.4f);
+    Student c = make_student("10000008", "Student 08", 5, 7, 2005, 8.9f);
+    Student d = make_student("10000003", "Student 03", 19, 10, 2003, 6.9f);
 
     AddFirst(&l, GetNode(b));
     AddLast(&l, GetNode(c));
@@ -322,7 +322,7 @@ static void demo_singly_list(void) {
     printf("Singly linked list after insertion:\n");
     PrintList(l);
 
-    printf("\nSearch for student ID 22207011:\n");
+    printf("\nSearch for student ID 10000002:\n");
     NODE *found = SearchNode(l, b);
     if (found) {
         print_student(found->data);

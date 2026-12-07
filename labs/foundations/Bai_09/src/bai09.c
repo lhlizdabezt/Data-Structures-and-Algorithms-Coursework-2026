@@ -559,11 +559,11 @@ static void demo_array_tasks(Student students[], int n) {
         print_student(students[i]);
     }
 
-    const char *target = "22207056";
+    const char *target = "10000006";
     int pos = find_student_by_id(students, n, target);
     printf("\nSearch for student ID %s: %s\n",
            target, pos >= 0 ? students[pos].name : "not found");
-    update_name_by_id(students, n, target, "L H Long");
+    update_name_by_id(students, n, target, "Updated Student");
     write_students("outputs/students_updated.txt", students, n);
 
     memcpy(work, students, (size_t)n * sizeof(Student));
@@ -597,8 +597,8 @@ static void demo_dlist_tasks(Student students[], int n) {
 
     AddHead(&l, students[0]);
     DeleteTail(&l);
-    DNode *found = FindInList(l, "22207033");
-    printf("Search the doubly linked list for student ID 22207033: %s\n",
+    DNode *found = FindInList(l, "10000004");
+    printf("Search the doubly linked list for student ID 10000004: %s\n",
            found ? found->data.name : "not found");
     QuickSortDList(&l);
     WriteList("outputs/dlist_quick_avg.txt", l);

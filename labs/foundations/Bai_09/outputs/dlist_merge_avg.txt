@@ -1,0 +1,8 @@
+7
+10000005;Student 05;avg=4.92
+10000003;Student 03;avg=6.04
+10000002;Student 02;avg=6.96
+10000004;Student 04;avg=7.76
+10000006;Updated Student;avg=8.20
+10000008;Student 08;avg=8.88
+10000007;Student 07;avg=9.22

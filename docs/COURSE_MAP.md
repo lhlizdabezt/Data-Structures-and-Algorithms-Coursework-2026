@@ -18,7 +18,7 @@
 
 | Submission | Focus | Included evidence |
 |---|---|---|
-| Bài 02 | Searching, monotonic runs, and record lookup | C11 source, synthetic field-layout data, build-and-run check |
+| Bài 02 | Searching, monotonic runs, and record lookup | C11 source, synthetic records, five-page report, Typst source, and build-and-run check |
 | Bài 03 | Required and advanced elementary sorting | C++ source, inputs, 15-page PDF report |
 | Bài 04 | Advanced sorting and measurements | Two C++ programs, CSV evidence, 20-page PDF report |
 | Bài 05 | Singly linked-list workflow and node transfer | C++ source, Typst source, 6-page PDF report |
@@ -28,7 +28,7 @@
 
 The submitted PDF reports are retained as original academic artifacts. Their visible language is Vietnamese; the repository-facing description is English.
 
-The [`reports`](../reports) directory also contains an 8-page consolidated report spanning Labs 02 through 09 and the submitted 3-page Lab 01 report, each with available Typst source. All eight retained PDFs open successfully, use A4 pages, and have SHA-256 entries in [`ARTIFACT_CHECKSUMS.sha256`](ARTIFACT_CHECKSUMS.sha256).
+The [`reports`](../reports) directory contains an eight-page summary and a sixteen-page technical report spanning Labs 02 through 09, as well as the three-page Lab 01 report. The retained PDFs use A4 pages and have SHA-256 entries in [`ARTIFACT_CHECKSUMS.sha256`](ARTIFACT_CHECKSUMS.sha256).
 
 ## Exam-review coverage
 
